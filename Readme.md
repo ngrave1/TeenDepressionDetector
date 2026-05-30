@@ -158,7 +158,7 @@ docker run -p 8000:8000 teen-mind-check
 <img src="figs_mental/roc_curve.png" alt="ROC AUC" width="500"/>
 
 <h3>Матрица ошибок</h3>
-<img src="figs_mental/conf_matrx.png" alt="Confusion Matrix" width="400"/>
+<img src="figs_mental/conf_matr.png" alt="Confusion Matrix" width="400"/>
 
 ## Настройка порога
 
